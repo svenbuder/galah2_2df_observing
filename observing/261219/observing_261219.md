@@ -2,33 +2,42 @@
 
 All times are local (AEDT). `(+1)` indicates the following calendar day.
 
-## Twilight
+## 1 Twilight
 
 | Solar altitude | Evening (19 Dec) | Morning (20 Dec) |
 |---|---:|---:|
 | −12° | 21:08 | 04:53 |
 | −18° | 21:45 | 04:16 |
 
-## Observing plan
+## 2 Observing plan
+### 2.1 Primary observing plan
 
-| Slot | Field | Programme | Repeat / previous SDS | Start | End | UTDATE | Exp. [min] | Max ZD [°] | Max airmass | Relaxed ZD | Enters 30° | Leaves 30° |
-|---|---|---|---|---:|---:|---|---:|---:|---:|---|---|---|
-| 1 | `G2_0453-6515` | GALAH2 | No | 21:10 | 23:10 | `2026 12 19.47` | 120 | 43.1 | 1.37 | Yes | — | — |
-| 1 backup | `NGC_362_bright` | gc | No | 21:10 | 23:10 | `2026 12 19.47` | 120 | 46.0 | 1.44 | Yes | — | — |
-| 2 | `G2_0515-5600` | GALAH2 | No | 23:10 | 01:10 (+1) | `2026 12 19.55` | 120 | 28.1 | 1.13 | No | 22:49 | 02:03 (+1) |
-| 2 backup | `NGC_1851_bright` | gc | No | 23:10 | 01:10 (+1) | `2026 12 19.55` | 120 | 17.8 | 1.05 | No | 22:04 | 02:48 (+1) |
-| 3 | `G2_0714-2815` | GALAH2 | No | 01:25 (+1) | 03:25 (+1) | `2026 12 19.64` | 120 | 13.6 | 1.03 | No | 00:08 (+1) | 04:43 (+1) |
-| 3 backup | `NGC_2437` | oc | No | 01:25 (+1) | 03:25 (+1) | `2026 12 19.64` | 120 | 26.1 | 1.11 | No | 01:04 (+1) | 04:43 (+1) |
-| 4 | `G2_1153-5030` | GALAH2 | No | 03:40 (+1) | 04:50 (+1) | `2026 12 19.72` | 70 | 42.2 | 1.35 | Yes | 05:00 (+1) | 09:07 (+1) |
-| 4 backup | `G2_1223-5245` | GALAH2 | No | 03:40 (+1) | 04:50 (+1) | `2026 12 19.72` | 70 | 47.0 | 1.47 | Yes | 05:39 (+1) | 09:29 (+1) |
+| Slot | Field | Observe | Exp. [min] | ZD ≤ 30° | Max X | SDS |
+|---|---|---|---:|---|---:|---|
+| 1 | [G2_0453-6515](fld/G2_0453-6515.fld) | 21:10–23:10 | 120 | — | 1.37 | New |
+| 2 | [G2_0515-5600](fld/G2_0515-5600.fld) | 23:10–01:10 (+1) | 120 | 22:49–02:03 (+1) | 1.13 | New |
+| 3 | [G2_0714-2815](fld/G2_0714-2815.fld) | 01:25 (+1)–03:25 (+1) | 120 | 00:08 (+1)–04:43 (+1) | 1.03 | New |
+| 4 | [G2_1153-5030](fld/G2_1153-5030.fld) | 03:40 (+1)–04:50 (+1) | 70 | 05:00 (+1)–09:07 (+1) | 1.35 | New |
+
+### 2.2 Backup fields
+
+| Slot | Field | Programme | Exp. [min] | ZD ≤ 30° | Max X |
+|---|---|---|---:|---|---:|
+| 1 | [NGC_362_bright](fld/NGC_362_bright.fld) | gc | 120 | — | 1.44 |
+| 2 | [NGC_1851_faint](fld/NGC_1851_faint.fld) | gc | 120 | 22:04–02:48 (+1) | 1.05 |
+| 3 | [NGC_2477](fld/NGC_2477.fld) | oc | 120 | 00:41 (+1)–05:26 (+1) | 1.07 |
+| 4 | [G2_1223-5245](fld/G2_1223-5245.fld) | GALAH2 | 70 | 05:39 (+1)–09:29 (+1) | 1.47 |
 
 This is an ideal observing plan between evening and morning −12° twilight and may need to be adjusted according to actual observing conditions.
 
-Backup fields are alternatives, not additional scheduled observations. Non-zero backup time offsets require an adjustment to the observing sequence.
+Backup fields replace the corresponding primary field. A time offset in brackets indicates a suggested shift relative to the primary observing slot.
 
+— indicates that the field does not enter the 30° zenith distance limit.
+
+Max X refers to the maximum expected airmass during the proposed exposure.
 Previous SDS dates refer to planned observations. Check that a valid SDS file exists before reusing it.
 
-## Observing report
+## 3  Observing report
 
 **Observers:**
 
@@ -43,12 +52,12 @@ Previous SDS dates refer to planned observations. Check that a valid SDS file ex
 
 | Run | Field | Plate | Exp. [s] | Status | Seeing min [″] | Seeing max [″] | Comment |
 |---|---|---|---:|---|---:|---:|---|
-| | | | | | | | |
+| 000X | ? | ? | ? | ? | ? | ? | ? |
 
 **Additional comments / handover:**
 
 
-## Instructions
+## 4 Instructions
 
 - Aim for 120 minutes of science integration per field, unless otherwise specified in the observing plan.
 - Configure the next field during the current observation; keep the telescope pointing within 30° of zenith during robot configuration.
