@@ -1,0 +1,15 @@
+planning/figures/
+planning/observing_development/
+planning/fld_external/
+# Large local catalogues and intermediate products
+*.fits
+*.fit
+*.fits.gz
+*.parquet
+input_catalogs/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.env
