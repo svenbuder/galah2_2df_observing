@@ -1,5 +1,7 @@
 # GALAH 2 — Observing night 261219
 
+[Latest observing files on GitHub](https://github.com/svenbuder/galah2_2df_observing/tree/main/observing/261219)
+
 All times are local (AEDT). `(+1)` indicates the following calendar day.
 
 ## 1 Twilight
@@ -23,8 +25,8 @@ All times are local (AEDT). `(+1)` indicates the following calendar day.
 
 | Slot | Field | Programme | Exp. [min] | ZD ≤ 30° | Max X |
 |---|---|---|---:|---|---:|
-| 1 | [NGC_362_bright](fld/NGC_362_bright.fld) | gc | 120 | — | 1.44 |
-| 2 | [NGC_1851_faint](fld/NGC_1851_faint.fld) | gc | 120 | 22:04–02:48 (+1) | 1.05 |
+| 1 | [G2_0453-7215](fld/G2_0453-7215.fld) | GALAH2 | 120 | — | 1.46 |
+| 2 | [G2_0549-1745](fld/G2_0549-1745.fld) | GALAH2 | 120 | 23:03–02:59 (+1) | 1.14 |
 | 3 | [NGC_2477](fld/NGC_2477.fld) | oc | 120 | 00:41 (+1)–05:26 (+1) | 1.07 |
 | 4 | [G2_1223-5245](fld/G2_1223-5245.fld) | GALAH2 | 70 | 05:39 (+1)–09:29 (+1) | 1.47 |
 
@@ -59,11 +61,76 @@ Previous SDS dates refer to planned observations. Check that a valid SDS file ex
 
 ## 4 Instructions
 
-- Aim for 120 minutes of science integration per field, unless otherwise specified in the observing plan.
-- Configure the next field during the current observation; keep the telescope pointing within 30° of zenith during robot configuration.
-- The first field may exceed 30° zenith distance if the second field has already been configured.
-- The last field may exceed 30° zenith distance if no further plate configuration is required.
-- Check the configuration validity and current conditions before observing. Use the designated backup where appropriate.
-- Record every science exposure, including failed exposures. Provide comments for failed or problematic exposures.
-- Record the seeing for each exposure.
-- Save the actual configurations used in `sds/`.
+### Observing and configuration constraints
+
+- Aim for 120 minutes of science integration per field, unless otherwise specified in the observing plan (we can shorten/extend the exposure time as needed).
+- The 2dF robot may only configure fibres when the telescope is within 30° of zenith, whether stationary or tracking.
+- Observations may continue beyond 30° zenith distance, but no plate configuration may take place during this time.
+- Configure the next field during the current observation when the zenith distance permits.
+- The first and last fields may exceed 30° zenith distance if no further plate configuration is required.
+- Check the configuration validity and observing conditions. Use the designated backup field where appropriate.
+
+### CONFIGURE settings — required after every restart
+
+**Both clearance values must be increased to 1000 microns.**
+
+1. Open the FLD file in CONFIGURE.
+2. In the **AAO Fibre Configuration** window, select **Options → Expert** to activate expert mode.
+3. Select **Commands → Allocate** to open the **Allocation** window.
+4. Change both **Fibre clearance** and **Button clearance** from 460 to **1000 microns**.
+5. Click **OK** to begin the allocation.
+
+**Repeat these clearance changes every time CONFIGURE is restarted.**
+
+### Saving configurations and documenting observations
+
+- Save the actual configurations used for observations in `sds/`.
+- Append `_p0.sds` for plate 0 or `_p1.sds` for plate 1 to the field name.
+- For example: `G2_0453-6515_p0.sds` or `G2_0453-6515_p1.sds`.
+- When reusing an SDS file from a previous night, ensure that it corresponds to the correct plate.
+- Record every science exposure, including failed exposures, in the exposure log.
+- Record the actual field, plate, run number, exposure time, seeing and any relevant comments.
+
+
+
+## 5 Observability and finding charts
+
+### 5.1 Nightly observability
+
+![Nightly observability](figures/observability_261219.png)
+
+### 5.2 Primary fields
+
+#### Slot 1: G2_0453-6515
+
+![G2_0453-6515 finding chart](figures/G2_0453-6515_finding_chart.png)
+
+#### Slot 2: G2_0515-5600
+
+![G2_0515-5600 finding chart](figures/G2_0515-5600_finding_chart.png)
+
+#### Slot 3: G2_0714-2815
+
+![G2_0714-2815 finding chart](figures/G2_0714-2815_finding_chart.png)
+
+#### Slot 4: G2_1153-5030
+
+![G2_1153-5030 finding chart](figures/G2_1153-5030_finding_chart.png)
+
+### 5.3 Backup fields
+
+#### Slot 1: G2_0453-7215
+
+![G2_0453-7215 finding chart](figures/G2_0453-7215_finding_chart.png)
+
+#### Slot 2: G2_0549-1745
+
+![G2_0549-1745 finding chart](figures/G2_0549-1745_finding_chart.png)
+
+#### Slot 3: NGC_2477
+
+![NGC_2477 finding chart](figures/NGC_2477_finding_chart.png)
+
+#### Slot 4: G2_1223-5245
+
+![G2_1223-5245 finding chart](figures/G2_1223-5245_finding_chart.png)
