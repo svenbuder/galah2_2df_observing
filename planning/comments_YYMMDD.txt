@@ -1,0 +1,1 @@
+# fields=[run,obstatus,seeing_min,seeing_max,comment] 
