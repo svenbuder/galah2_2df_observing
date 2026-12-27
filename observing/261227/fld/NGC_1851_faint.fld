@@ -1,7 +1,7 @@
 *
 LABEL RELICS_NGC_1851_faint
 * UTDATE at transit (21:32 local) on the night of 2027-02-01; configure assumes +-4 h of transit
-UTDATE 2026 12 27.56
+UTDATE 2026 12 27.55
 CENTRE  05 14 06.76 -40 02 47.6
 EQUINOX J2000.0
 * PROPER_MOTIONS already included: Gaia DR3 J2016.0 positions propagated to J2027.08

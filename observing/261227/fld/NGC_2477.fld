@@ -1,12 +1,12 @@
 * GALAH 2
 LABEL NGC_2477
 * Programme: oc
-* Expected observing midpoint: 2026-12-28 02:45 AEDT
-UTDATE 2026 12 27.66
+* Expected observing midpoint: 2026-12-28 02:30 AEDT
+UTDATE 2026 12 27.65
 CENTRE 07 52 10.81 -38 32 04.0
 EQUINOX J2000
 * Positions propagated to the observing epoch
-* Epoch UTC: 2026-12-27T15:45:00.000
+* Epoch UTC: 2026-12-27T15:30:00.000
 * Programme and guide astrometry: Gaia
 * Name RA Dec Type Priority Gmag ProgramID
 gaiadr4_5538494679075370752    07 51 47.04 -38 33 53.3 P 9 11.08 0
